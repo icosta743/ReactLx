@@ -1,0 +1,43 @@
+form {
+  width: 100%;
+  max-width: 34rem;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+  background: linear-gradient(180deg, #2a3f3f 0%, #1f4a4a 100%);
+}
+
+form h2 {
+  text-align: center;
+  font-size: 1.25rem;
+}
+
+.control-row {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.control label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #9ab0b0;
+  text-align: center;
+}
+
+.control input {
+  width: 100%;
+  padding: 0.5rem;
+  border: none;
+  border-radius: 4px;
+  background-color: white;
+}
+
+.form-actions {
+  text-align: center;
+  margin: 1rem 0 0 0;
+}
