@@ -33,6 +33,12 @@ export default function PrendasNatal() {
         >
           Bruno
         </ButtonComponent>
+        <ButtonComponent
+          isActive={responsavel == "antonio"}
+          functionForClick={() => handleClick("antonio")}
+        >
+          António
+        </ButtonComponent>
       </menu>
       <div>
         {!responsavel ? (

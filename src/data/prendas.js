@@ -12,6 +12,7 @@ export const RESPONSAVEIS = {
     { id: "camisa", para: "Irmão", produto: "Camisa" },
     { id: "chocolates", para: "Irmã", produto: "Chocolates" },
   ],
+  antonio: [],
 };
 
 //detalhe de cada prenda
