@@ -37,7 +37,7 @@ export default function PrendasNatal() {
           isActive={responsavel == "antonio"}
           functionForClick={() => handleClick("antonio")}
         >
-          António
+          Antonio
         </ButtonComponent>
       </menu>
       <div>
