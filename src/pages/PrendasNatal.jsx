@@ -11,6 +11,25 @@ export default function PrendasNatal() {
     setResponsavel(nome);
   }
 
+  let tabContent = <p>Escolhe um responsável:</p>;
+  if (responsavel) {
+    if (!RESPONSAVEIS[responsavel]) {
+      tabContent = <p>Não foi possível carregar as prendas.</p>;
+    } else if (!RESPONSAVEIS[responsavel][0]) {
+      tabContent = <p>Nenhuma prenda atribuída.</p>;
+    } else {
+      tabContent = (
+        <ul>
+          {RESPONSAVEIS[responsavel].map((prenda) => (
+            <li key={prenda.id}>
+              {prenda.para}: <Link to={`/prenda-detail/${prenda.id}`}>{prenda.produto}</Link>
+            </li>
+          ))}
+        </ul>
+      );
+    }
+  }
+
   return (
     <div className="prendas">
       <h2>Prendas de Natal</h2>
@@ -37,26 +56,11 @@ export default function PrendasNatal() {
           isActive={responsavel == "antonio"}
           functionForClick={() => handleClick("antonio")}
         >
-          Antonio
-        </ButtonComponent>        
+          António
+        </ButtonComponent>
       </menu>
       <div>
-        {!responsavel ? (
-          <p>Escolhe um responsável:</p>
-        ) : !RESPONSAVEIS[responsavel] ? (
-          <p>Não foi possível carregar as prendas.</p>
-        ) : RESPONSAVEIS[responsavel].length == 0 ? (
-          <p>Nenhuma prenda atribuída.</p>
-        ) : (
-          <ul>
-            {RESPONSAVEIS[responsavel].map((prenda) => (
-              <li key={prenda.id}>
-                {prenda.para}: {prenda.produto}{" "}
-                <Link to={`/prenda-detail/${prenda.id}`}>aqui</Link>
-              </li>
-            ))}
-          </ul>
-        )}
+        {tabContent}
       </div>
     </div>
   );
