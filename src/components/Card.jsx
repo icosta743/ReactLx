@@ -8,6 +8,7 @@ export default function Card(props) {
         {props.firstName} {props.lastName}
       </p>
       <p>{props.title}</p>
+      <p>{props.age}</p>
     </div>
   );
 }

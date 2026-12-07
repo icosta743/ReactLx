@@ -1,0 +1,21 @@
+.prendas {
+  background-color: #242424;
+  color: white;
+  padding: 30px;
+  margin: 20px 0;
+  text-align: center;
+  border-bottom: 3px solid violet;
+}
+
+.prendas ul {
+  list-style: none;
+  padding: 0;
+}
+
+.active-btn {
+  background-color: green;
+}
+
+.prendas h2 {
+  color: white;
+}

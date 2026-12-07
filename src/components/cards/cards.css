@@ -1,0 +1,27 @@
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.c-card {
+  background-color: #fbebd7;
+  width: 200px;
+  padding: 1rem;
+  text-align: center;
+  border-radius: 6px;
+}
+
+.c-card h3 {
+  font-size: 1.4rem;
+}
+
+.c-card h6 {
+  font-size: 0.85rem;
+}
+
+.c-card img {
+  width: 30px;
+}
